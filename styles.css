@@ -1,1 +1,50 @@
 /*  your css code here. If applicable */
+/* General reset for clean spacing */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Container: Holds the testimonials */
+.main-container {
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Individual Testimonial Card */
+.testimonial-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+/* Testimonial Content Styling */
+.testimonial-text {
+    font-size: 16px;
+    color: #333;
+    margin: 0 0 15px 0;
+}
+
+/* Author: Right-aligned and Italic */
+.author {
+    text-align: right;
+    font-style: italic;
+    font-weight: bold;
+    color: #555;
+    margin: 0;
+}
